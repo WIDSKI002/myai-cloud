@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myai-cloud",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "myai-db",
+      "database_id": "129f5c41-f448-4d94-8da0-d2072bf92367"
+    }
+  ],
+  "vars": {
+    "TEXT_MODEL": "@cf/meta/llama-3.1-8b-instruct-fast",
+    "VISION_MODEL": "@cf/meta/llama-3.2-11b-vision-instruct",
+    "AUTO_MEMORY": "true"
+  }
+}

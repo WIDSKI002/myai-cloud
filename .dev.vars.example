@@ -1,0 +1,3 @@
+# Skopiuj do .dev.vars tylko do lokalnych testów. Nie commituj .dev.vars.
+APP_PASSWORD=change-this-to-a-long-unique-password
+SESSION_SECRET=replace-with-32-byte-random-secret
